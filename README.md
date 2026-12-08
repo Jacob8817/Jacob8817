@@ -22,6 +22,7 @@
 </p>
 
 <p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Jacob8817&amp;label=Profile%20views&amp;color=365A82&amp;style=flat-square" />
   <a href="https://github.com/Jacob8817?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Jacob8817?style=flat-square&amp;logo=github&amp;label=Followers" /></a>
   <a href="https://github.com/Jacob8817?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Jacob8817?style=flat-square&amp;logo=github&amp;label=Stars" /></a>
 </p>
