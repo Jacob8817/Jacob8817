@@ -84,22 +84,6 @@ My academic work also includes conference presentations on medical ultrasound de
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/Jacob8817?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=Jacob8817&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;hide_title=true" alt="GitHub contribution statistics" width="49%" />
-  </a>
-  <a href="https://github.com/Jacob8817?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacob8817&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;langs_count=8" alt="Languages in public repositories" width="40%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Jacob8817">
-    <img src="https://streak-stats.demolab.com/?user=Jacob8817&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak" />
-  </a>
-</p>
 
 ## Current focus
 
